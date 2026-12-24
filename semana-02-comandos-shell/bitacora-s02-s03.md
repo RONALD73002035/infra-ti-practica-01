@@ -223,8 +223,8 @@ informe.txt  nota-revisada.txt
 
 - Qué aprendí: navegar, leer archivos y controlar cambios con `cp`, `mv` y `rm`.
 - Duda o error y cómo lo revisé: apareció `File exists` porque el directorio ya existía. Usé `mkdir -p` y comprobé las carpetas con `pwd` y `ls`.
-- Qué quedó pendiente: publicar y comprobar el commit de esta bitácora en GitHub.
-- Repositorio de destino: https://github.com/RONALD73002035/infra-ti-practica-01 (publicación de esta sesión pendiente de comprobación).
+- Estado de publicación: bitácora publicada y verificada mediante el commit `3dd23b4`.
+- Repositorio de destino: https://github.com/RONALD73002035/infra-ti-practica-01
 
 ## Preguntas de la sesión
 

@@ -167,8 +167,8 @@ find . -type f
 
 - Qué aprendí: buscar coincidencias, localizar archivos y crear reportes mediante redirecciones y tuberías.
 - Duda o error y cómo lo revisé: `grep "ERROR"` mostró dos coincidencias y no incluyó la línea en minúsculas. Comparé las salidas con `grep -ni`, que mostró las líneas 2, 5 y 7.
-- Qué quedó pendiente: publicar esta bitácora y `caja01.txt` y verificar su commit.
-- Repositorio de destino: https://github.com/RONALD73002035/infra-ti-practica-01 (publicación de esta sesión pendiente de comprobación).
+- Estado de publicación: bitácora y reporte `caja01.txt` publicados. Reorganización verificada mediante el commit `3dd23b4`.
+- Repositorio de destino: https://github.com/RONALD73002035/infra-ti-practica-01
 
 ## Preguntas de la sesión
 

@@ -123,8 +123,8 @@ ucps-s01-clase02/
 ## Cierre
 
 - **Diferencia entre mkdir y cp:** `mkdir` crea directorios; `cp` copia archivos (o directorios con las opciones apropiadas) sin eliminar el origen.
-- **Cómo confirmé el archivo y el commit en GitHub:** Pendiente de verificar después de publicar esta bitácora.
-- **Enlace al archivo en GitHub:** Pendiente de completar después de la publicación.
+- **Cómo confirmé el archivo y el commit en GitHub:** Publicación verificada mediante el commit `3dd23b4`.
+- **Enlace al archivo en GitHub:** https://github.com/RONALD73002035/infra-ti-practica-01/blob/main/semana-01-linux/bitacora-s01-s02.md
 - **Una duda:** ¿Cómo se puede comprobar si dos archivos copiados tienen exactamente el mismo contenido?
 - **Error o dificultad concreta:** La instalación inicial de Ubuntu presentó el error `0x80370102` debido a que la virtualización estaba deshabilitada. Se habilitó el subsistema de Linux y se seleccionó WSL 1. La primera distribución quedó atascada en su configuración inicial, por lo que se instaló Ubuntu 22.04 LTS, donde pude completar todos los ejercicios de la práctica.
 
