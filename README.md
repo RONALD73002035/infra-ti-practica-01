@@ -1,2 +1,26 @@
-# infra-ti-practica-01
-Prácticas de Infraestructura de TI UCPS
+# Infraestructura de TI – UCPS
+
+**Estudiante:** Ronald Aldair Mendoza Paucar
+
+Repositorio de actividades, laboratorios y bitácoras del curso de Infraestructura de TI.
+
+## Actividad 01 – Linux
+- [Bitácora de Linux](guia-linux.md)
+- Creación de directorios, navegación y copia de archivos.
+
+## Actividad 02 – Comandos shell
+- [Bitácora de la sesión 03](bitacora-s02-s03.md)
+- [Bitácora de la sesión 04](bitacora-s02-s04.md)
+- [Reporte de errores de caja01](caja01.txt)
+
+## Caso Bodega El Barrio
+- Cajas: registro de ventas.
+- PC de administración: gestión administrativa.
+- Servidor: almacenamiento de archivos e inventario.
+- Router: comunicación entre equipos.
+
+## Entorno de trabajo
+- Ubuntu 22.04 LTS
+- WSL 1
+- Bash
+- GitHub
