@@ -1,0 +1,1 @@
+Bodega El Barrio: dos cajas y una PC de administración usan archivos e inventario mediante un servidor y un router.
