@@ -1,0 +1,9 @@
+08:00 INFO caja01 inicio
+08:05 ERROR caja01 sin_conexion
+08:06 INFO caja02 inicio
+08:10 WARN servidor espacio_bajo
+08:12 ERROR caja02 inventario_no_disponible
+08:15 INFO servidor respaldo_ok
+08:18 error caja01 reintento_fallido
+08:20 INFO router enlace_ok
+

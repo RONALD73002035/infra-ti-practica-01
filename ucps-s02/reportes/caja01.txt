@@ -1,0 +1,2 @@
+08:05 ERROR caja01 sin_conexion
+08:18 error caja01 reintento_fallido

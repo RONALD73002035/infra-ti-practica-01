@@ -1,0 +1,3 @@
+servidor archivos e inventario
+router comunicacion
+cajas venta y consulta
